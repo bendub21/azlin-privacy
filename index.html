@@ -72,14 +72,14 @@
 <body>
 <main>
   <h1>Azlin Privacy Policy</h1>
-  <p class="meta">Last updated: December 2, 2026</p>
+  <p class="meta">Last updated: December 4, 2026</p>
 
   <p>This policy explains what the Azlin app does with information. Azlin is a field mapping and navigation app for adults. It is not directed to children.</p>
   <p>The developer of Azlin (“we”) can be reached at <a href="mailto:app.azlin@gmail.com">app.azlin@gmail.com</a>. Azlin has no user accounts and no separate company website.</p>
 
   <h2>Short version</h2>
   <ul>
-    <li>Points, tracks, imported files, notes, and offline maps stay on your phone unless you export them or attach a diagnostics log to an email you send.</li>
+    <li>Points, tracks, imported files, notes, and offline maps stay on your phone unless you export them, attach a diagnostics log to an email you send, or Android backup copies the app’s storage to your Google account.</li>
     <li>While you are online, the area on the map is sent to map, search, routing, and speed-limit services so those features can work. That is precise location. It is required for the online map.</li>
     <li>A place or address search also sends the words you type. You can use the app without doing that search.</li>
     <li>We do not sell information, show ads, or run an analytics or crash-reporting service.</li>
@@ -88,7 +88,8 @@
 
   <h2>Information that stays on your phone</h2>
   <p>Azlin stores your work in the app’s private storage on the device. That includes saved points, notes, collections, profiles, recorded tracks, imported spreadsheets and GIS files, map files you add from the phone, offline maps you download, and a diagnostics log if recording is turned on.</p>
-  <p>We do not upload that information. It leaves the phone only if you export or share a file yourself, or if you choose to attach the diagnostics log to a feedback email.</p>
+  <p>We do not upload that information to ourselves. It leaves the phone if you export or share a file, if you attach the diagnostics log to a feedback email, or if Android backup copies the app’s storage to your own Google account.</p>
+  <p>That Google copy happens only when backup is turned on for the phone. Google holds it under your account. We do not receive it, and we cannot delete it. You can turn Android backup off in the phone’s system settings.</p>
   <p>You can delete it in the app. Uninstalling Azlin, or clearing the app’s storage in Android settings, removes what is still on the phone. Offline map files are included in that app storage.</p>
   <p>Files you import can contain names, notes, or other details you or someone else put in them. Azlin keeps those files on the phone for the map. You are responsible for having the right to load that material into the app.</p>
   <p>“Copy my location” copies coordinates to the phone’s clipboard. Azlin does not send the clipboard anywhere.</p>
@@ -144,8 +145,8 @@
     </tbody>
   </table>
 
-  <p>These connections use HTTPS. The request also includes a fixed app name, “Azlin (offline field navigation; Flutter),” so the service will accept it. That name is the same on every phone. We do not send an advertising ID, Android ID, or other ID that identifies one device.</p>
-  <p>A separate check asks Google (<code>connectivitycheck.gstatic.com</code>) whether the phone is online. That check does not include your GPS coordinates. Like any web request, the connection itself reveals a network address to the site that answers it. We do not read that address or use it to identify you.</p>
+  <p>These connections use HTTPS. Each service in the table also sees the phone’s network address, the way any website does when you open it. We do not read that address or use it to identify you. The request also includes a fixed app name, “Azlin (offline field navigation; Flutter),” so the service will accept it. That name is the same on every phone. We do not send an advertising ID, Android ID, or other ID that identifies one device.</p>
+  <p>A separate check asks Google (<code>connectivitycheck.gstatic.com</code>) whether the phone is online. That check does not include your GPS coordinates.</p>
 
   <h2>Searches</h2>
   <p>If you search for a place or address while online, the words you type are sent to Komoot’s Photon service, along with the location hint described above. We use those words only to find a place and show it on the map. We do not keep a search history on a server of our own.</p>
