@@ -137,6 +137,7 @@
   </table>
 
   <p>These connections use HTTPS. Each service in the table also sees the device’s network address, the way any website does when you open it. We do not read that address or use it to identify you. The request also includes a fixed app name, “Azlin (Flutter),” so the service will accept it. That name is the same on every device. We do not send an advertising ID, Android ID, or other ID that identifies one device.</p>
+  <p>When the device is online, Azlin also requests a short status file from the Cloudflare host. The request sends no GPS, no search text, and no device id. It does reveal the network address, like the other requests.</p>
   <p>A separate check asks Google (<code>connectivitycheck.gstatic.com</code>) whether the device is online. That check does not include your GPS coordinates.</p>
 
   <h2>Searches</h2>
